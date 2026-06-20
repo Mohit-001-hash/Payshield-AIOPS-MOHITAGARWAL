@@ -24,13 +24,15 @@ Digital payment systems face increasingly sophisticated threats — account take
 ---
 
 ## Architecture
+
+```text
 Frontend (React + Vite)
 ↓
 Backend API (Node.js + Express)
 ├── ML Engine     (FastAPI / Python)
 ├── Email Monitor (IMAP)
 ├── SMS Ingestion (HTTP)
-└── Blockchain    (Hardhat / Ethereum)
+└── Blockchain     (Hardhat / Ethereum)
 
 A loosely coupled, microservices-inspired design — each component is independently deployable and replaceable.
 
